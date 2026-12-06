@@ -104,3 +104,8 @@ The script verifies the published Part 1 SSE, changes each of the 14 fitted para
 by ±10% individually, and writes the sensitivity table to
 `results/pk-pd/part1_parameter_sensitivity.csv`. It also plots the nine-model comparison
 against fitted parameter count. Both figures are written as PDF and PNG to `figures/pk-pd/`.
+
+For the basic MATLAB versions of the two report charts, run
+`make_report_figures_matlab` from `part1_pkpd/` after generating the sensitivity CSV.
+The original MATLAB fit plot `figures/pk-pd/fit_7.png` compares the three
+killing functions under dynamic reversible binding.
