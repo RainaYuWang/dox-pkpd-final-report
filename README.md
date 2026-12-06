@@ -96,3 +96,11 @@ delayed regrowth in the high-dose conditions.
    Writes results to `results/dna-damage/` and figures to `figures/dna-damage/`.
 
 Part 2 needs `results/pk-pd/parameters.csv` from step 1. See the README in each part's folder for details.
+
+## Part 1 report figures
+
+After the full Part 1 fit, run `python part1_pkpd/report_analysis.py` from the repository root.
+The script verifies the published Part 1 SSE, changes each of the 14 fitted parameters
+by ±10% individually, and writes the sensitivity table to
+`results/pk-pd/part1_parameter_sensitivity.csv`. It also plots the nine-model comparison
+against fitted parameter count. Both figures are written as PDF and PNG to `figures/pk-pd/`.
