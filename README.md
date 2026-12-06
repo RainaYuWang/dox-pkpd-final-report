@@ -113,3 +113,8 @@ killing functions under dynamic reversible binding.
 Run `plot_part1_model_comparisons` in MATLAB from `part1_pkpd/` to generate the
 three-PK concentration comparison and the nine-model cell-count overlay.
 Both plots read the saved full-fit outputs, so they do not rerun optimization.
+
+For two focused cell-count comparisons, the same MATLAB script writes
+`part1_fit_three_cb_matlab.png` (three PK inputs with fitted-Hill killing)
+and `part1_fit_three_kill_matlab.png` (three killing laws with reversible PK).
+Corresponding treatment panels use identical time and cell-count scales.
