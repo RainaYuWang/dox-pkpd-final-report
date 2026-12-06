@@ -109,3 +109,7 @@ For the basic MATLAB versions of the two report charts, run
 `make_report_figures_matlab` from `part1_pkpd/` after generating the sensitivity CSV.
 The original MATLAB fit plot `figures/pk-pd/fit_7.png` compares the three
 killing functions under dynamic reversible binding.
+
+Run `plot_part1_model_comparisons` in MATLAB from `part1_pkpd/` to generate the
+three-PK concentration comparison and the nine-model cell-count overlay.
+Both plots read the saved full-fit outputs, so they do not rerun optimization.
