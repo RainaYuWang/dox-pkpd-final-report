@@ -149,6 +149,7 @@ def main():
                              sse=perturbed, delta_sse=perturbed - baseline))
     table = pd.DataFrame(rows)
     table.to_csv(RESULTS / "part1_parameter_sensitivity.csv", index=False)
+    FIGURES.mkdir(parents=True, exist_ok=True)
     plot_sensitivity(table, baseline)
     plot_complexity(summary)
     print(f"Validated {len(params)} fitted parameters and {len(observations)} observations. "
